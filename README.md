@@ -4,15 +4,7 @@ This repository contains my assessment work for the 'Computer Infrastructure' mo
 
 ## Assessment Overview
 
-The assessment explores various topics relating to computer infrastructure, using Python and Jupyter Notebook.
-
-The problems cover areas including:
-
-- Retrieving and working with financial data using the `yfinance` library.
-- Downloading and saving stock market data as CSV files.
-- Reading and processing data using Pandas.
-- Calculating percentage changes in stock prices.
-- Creating plots to visualise and compare stock market performance.
+This assessment involves applying computer infrastructure concepts through practical programming tasks using Python. The work explores the use of Python scripts, data handling, automation and development tools to complete a series of problems.
 
 ## Contents
 
