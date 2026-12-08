@@ -19,13 +19,13 @@ This assessment involves applying computer infrastructure concepts through pract
 
 The assessment covers the following problems:
 
-1. **Problem 1:** Using the yfinance library to retrieve historical stock market data for selected companies and save the data as CSV files.
+- **Problem 1:** Using the yfinance library to retrieve historical stock market data for selected companies and save the data as CSV files.
 
-2. **Problem 2:** Reading stock market data, calculating percentage changes in closing prices and creating plots to compare the performance of different companies.
+- **Problem 2:** Reading stock market data, calculating percentage changes in closing prices and creating plots to compare the performance of different companies.
 
-3. **Problem 3:** Creating an executable Python script (stocks.py) to download stock market data and generate visualisations.
+- **Problem 3:** Creating an executable Python script (stocks.py) to download stock market data and generate visualisations.
 
-4. **Problem 4:** Using GitHub Actions to automate the execution of Python scripts and scheduled data collection.
+- **Problem 4:** Using GitHub Actions to automate the execution of Python scripts and scheduled data collection.
 
 ## Requirements
 
