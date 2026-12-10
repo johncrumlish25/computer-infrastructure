@@ -1,0 +1,44 @@
+# Adapted from ChatGPT
+# https://chatgpt.com/share/6b1aa695-2ff0-83ed-b425-326e4104b144
+
+# Workflow to update stock data automatically.
+name: Update Stock Data
+
+# Run the workflow every Wednesday at 9am.
+on:
+  schedule:
+    - cron: '0 9 * * 3'
+  workflow_dispatch:
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Clone the repository.
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Set up Python.
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      # Install required packages.
+      - name: Install dependencies
+        run: |
+          pip install yfinance matplotlib pandas
+
+      # Run stocks.py.
+      - name: Run stocks.py
+        run: python stocks.py
+
+      # Commit and push changes.
+      - name: Commit and push changes
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -A
+          git commit -m "Updated stock data" || echo "No changes to commit"
+          git push
