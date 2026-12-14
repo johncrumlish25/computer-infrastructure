@@ -10,6 +10,10 @@ on:
     - cron: '0 9 * * 3'
   workflow_dispatch:
 
+# Allow GitHub Actions to commit and push changes.
+permissions:
+  contents: write
+
 jobs:
   update-data:
     runs-on: ubuntu-latest
