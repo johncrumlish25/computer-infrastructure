@@ -1,6 +1,6 @@
 # Computer Infrastructure - Assessment
 
-This repository contains my assessment work for the 'Computer Infrastructure' module delievered by [ATU](https://atu.ie).
+This repository contains my assessment work for the 'Computer Infrastructure' module delivered by [ATU](https://atu.ie).
 
 ## Assessment Overview
 
@@ -17,7 +17,7 @@ This assessment involves applying computer infrastructure concepts through pract
 - `requirements.txt` - Python packages required for the project.
 - `stocks.py` - Python script for downloading stock market data and generating plots.
 
-## Assessment Topics
+## Assessment Problems
 
 The assessment covers the following problems:
 
@@ -41,7 +41,11 @@ The project uses Python and the following main libraries and modules:
 - Pandas
 - os
 
-All packages are listed in `requirements.txt`.
+All required packages are listed in `requirements.txt`.
+
+## Data Source
+
+Stock market data is retrieved from [Yahoo Finance](https://finance.yahoo.com) using the Python `yfinance` library.
 
 ## How to Clone and Run This Repository
 
