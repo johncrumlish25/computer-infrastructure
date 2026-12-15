@@ -8,12 +8,14 @@ This assessment involves applying computer infrastructure concepts through pract
 
 ## Contents
 
+- `.github/workflows/stocks.yml` - GitHub Actions workflow for automating the execution of `stocks.py`.
 - `data/` - Folder containing datasets generated and used throughout the assessment.
 - `plots/` - Folder containing plots and visualisations generated throughout the assessment.
 - `problems.ipynb` - Jupyter notebook containing the assessment problems and solutions.
 - `AGENTS.md` - Instructions and guidelines for using AI as a learning and programming aid.
 - `.gitignore` - Files and folders that should not be included in the Git repository.
 - `requirements.txt` - Python packages required for the project.
+- `stocks.py` - Python script for downloading stock market data and generating plots.
 
 ## Assessment Topics
 
